@@ -1,3 +1,28 @@
+
+- [El Inmigrante](https://elinmigrante.vercel.app/)
+  
+- [All Watched Over by Machines of Loving Grace](https://marlonbarrios.github.io/alwatchedoverbymachinesoflovinggrace/)
+
+- [Cyberblue](https://marlonbarrios.github.io/cyberblue/)
+
+- [Extraordinary Alien 2](https://marlonbarrios.github.io/extraordinary_alien2/)
+- - [Barely There](https://marlonbarrios.github.io/barely_there/)
+-  [We Came to Rule](https://marlonbarrios.github.io/we_came_to_rule/)
+-  [She Has Good Genes](https://marlonbarrios.github.io/she_has_good_genes/)
+
+ - [Instrumental Proximities](https://marlonbarrios.github.io/instrumentalproximities/)
+
+- [Impossible Simplicity](https://marlonbarrios.github.io/impossiblesimplicity/)
+
+- - [Bauhaus Time Travelers Daydream](https://bauhaus-time-travelers-daydream.vercel.app/)
+- [Looking for Mr. Parker](https://lookingformrparker.vercel.app/)
+
+https://in-pursuit-of-stolen-ghosts-may-202.vercel.app/
+
+- [Decolonial AI](https://pangeaia-2.vercel.app/?agentConfig=Pangea_IA)
+
+
+
 ## VIDEO_APP
 - [All Watched Over by Machines of Loving Grace](https://marlonbarrios.github.io/alwatchedoverbymachinesoflovinggrace/)
 - [We Came to Rule](https://marlonbarrios.github.io/we_came_to_rule/)
@@ -13,7 +38,13 @@
 - [Extraordinary Alien 2](https://marlonbarrios.github.io/extraordinary_alien2/)
 - [Instrumental Proximities](https://marlonbarrios.github.io/instrumentalproximities/)
 - [Body Proximities](https://marlonbarrios.github.io/body_proximities/)
-- [Impossible Simplicity](https://marlonbarrios.github.io/impossiblesimplicity/)
+
+- [El Inmigrante](https://elinmigrante.vercel.app/)
+- [Decolonial AI](https://pangeaia-2.vercel.app/?agentConfig=Pangea_IA)
+- - [Machine Forgetting](https://machine-forgetting-textvoice-gestur.vercel.app/)
+- [I Am Not Saying](https://i-am-not-saying.vercel.app/)
+
+- - [Impossible Simplicity](https://marlonbarrios.github.io/impossiblesimplicity/)
 
 ## AI Realtime
 - [Bauhaus Time Travelers Daydream](https://bauhaus-time-travelers-daydream.vercel.app/)
