@@ -5,31 +5,32 @@
 
 - [Canonical01](https://marlonbarrios.github.io/canonical01/)
 
+LOOKING FOR MR PARKER LOCAL AI
+
+  - [Looking for Mr. Parker](https://lookingformrparker.vercel.app/)
+
 - [Cyberblue](https://marlonbarrios.github.io/cyberblue/)
 
 - [Extraordinary Alien 2](https://marlonbarrios.github.io/extraordinary_alien2/)
 
-- - [Barely There](https://marlonbarrios.github.io/barely_there/)
+- [Barely There](https://marlonbarrios.github.io/barely_there/)
   - 
 -  [We Came to Rule](https://marlonbarrios.github.io/we_came_to_rule/)
 
 -  - [Decolonial AI](https://pangeaia-2.vercel.app/?agentConfig=Pangea_IA)
+ 
+INP{URSUIT POF STOLEN GHOSTS  LOCAL AI
 
--  
 -  [She Has Good Genes](https://marlonbarrios.github.io/she_has_good_genes/)
 
  - [Instrumental Proximities](https://marlonbarrios.github.io/instrumentalproximities/)
 
+ - [TongueZap: The Hungry Chameleon Game](https://marlonbarrios.github.io/tonguezap/)
 
 
-- - [Bauhaus Time Travelers Daydream](https://bauhaus-time-travelers-daydream.vercel.app/)
+BAUHAUS LOCAL AI
+-  [Bauhaus Time Travelers Daydream](https://bauhaus-time-travelers-daydream.vercel.app/)
  
-- [Looking for Mr. Parker](https://lookingformrparker.vercel.app/)
-- 
-
-
-
-- 
 - [Impossible Simplicity](https://marlonbarrios.github.io/impossiblesimplicity/)
 
 
