@@ -15,7 +15,7 @@ LOOKING FOR MR PARKER LOCAL AI
 
 - [Extraordinary Alien 2](https://marlonbarrios.github.io/extraordinary_alien2/)
 
-  - 
+
 -  [We Came to Rule](https://marlonbarrios.github.io/we_came_to_rule/)
 
 -  - [Decolonial AI](https://pangeaia-2.vercel.app/?agentConfig=Pangea_IA)
@@ -23,6 +23,8 @@ LOOKING FOR MR PARKER LOCAL AI
 INP{URSUIT POF STOLEN GHOSTS  LOCAL AI
 
 -  [She Has Good Genes](https://marlonbarrios.github.io/she_has_good_genes/)
+
+-  - [God Mode (Palantir)](https://marlonbarrios.github.io/god_mode_palantir/)
 
  - [Instrumental Proximities](https://marlonbarrios.github.io/instrumentalproximities/)
 
