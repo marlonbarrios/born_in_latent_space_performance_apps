@@ -7,24 +7,26 @@ PERFORMANCE MIAMI
 
 - [Canonical01](https://marlonbarrios.github.io/canonical01/)
 
-LOOKING FOR MR PARKER LOCAL AI
-
-  - [Looking for Mr. Parker](https://lookingformrparker.vercel.app/)
+(LOOKING FOR MR PARKER LOCAL AI
+- [Looking for Mr. Parker](https://lookingformrparker.vercel.app/))
 
 - [Cyberblue](https://marlonbarrios.github.io/cyberblue/)
 
 - [Extraordinary Alien 2](https://marlonbarrios.github.io/extraordinary_alien2/)
 
+- [Relentless Epistemic Acts acts](https://marlonbarrios.github.io/relentless_epistemics_acts/)
 
 -  [We Came to Rule](https://marlonbarrios.github.io/we_came_to_rule/)
 
--  - [Decolonial AI](https://pangeaia-2.vercel.app/?agentConfig=Pangea_IA)
+-  [Decolonial AI](https://pangeaia-2.vercel.app/?agentConfig=Pangea_IA)
+-  
+-  [I Am Not Saying](https://i-am-not-saying.vercel.app/)
  
 INP{URSUIT POF STOLEN GHOSTS  LOCAL AI
 
 -  [She Has Good Genes](https://marlonbarrios.github.io/she_has_good_genes/)
 
--  - [God Mode (Palantir)](https://marlonbarrios.github.io/god_mode_palantir/)
+-  [God Mode (Palantir)](https://marlonbarrios.github.io/god_mode_palantir/)
 
  - [Instrumental Proximities](https://marlonbarrios.github.io/instrumentalproximities/)
 
@@ -32,10 +34,7 @@ INP{URSUIT POF STOLEN GHOSTS  LOCAL AI
 
 
 BAUHAUS LOCAL AI
--  [Bauhaus Time Travelers Daydream](https://bauhaus-time-travelers-daydream.vercel.app/)
 
--  
-- [Barely There](https://marlonbarrios.github.io/barely_there/)
  
 - [Impossible Simplicity](https://marlonbarrios.github.io/impossiblesimplicity/)
 
