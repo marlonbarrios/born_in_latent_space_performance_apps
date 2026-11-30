@@ -16,13 +16,13 @@ PERFORMANCE MIAMI
 
 - [Relentless Epistemic Acts acts](https://marlonbarrios.github.io/relentless_epistemics_acts/)
 
--  [We Came to Rule](https://marlonbarrios.github.io/we_came_to_rule/)
+- [We Came to Rule](https://marlonbarrios.github.io/we_came_to_rule/)
 
--  [Decolonial AI](https://pangeaia-2.vercel.app/?agentConfig=Pangea_IA)
--  
--  [I Am Not Saying](https://i-am-not-saying.vercel.app/)
+- [Decolonial AI](https://pangeaia-2.vercel.app/?agentConfig=Pangea_IA)
+  
+- [I Am Not Saying](https://i-am-not-saying.vercel.app/)
  
-INP{URSUIT POF STOLEN GHOSTS  LOCAL AI
+IN PURSUIT POF STOLEN GHOSTS  LOCAL AI
 
 -  [She Has Good Genes](https://marlonbarrios.github.io/she_has_good_genes/)
 
